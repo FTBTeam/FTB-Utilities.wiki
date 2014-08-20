@@ -14,9 +14,9 @@ LatCoreMC will check for new versions of my mods, but you can disable automatic 
 
 # The Security System
 
-/latcore whitelist <list | clear>
-/latcore whitelist <add | rem> <username>
-/latcore whitelist <addUUID | remUUID> <UUID>
+/latcore whitelist \<list | clear\>
+/latcore whitelist \<add | rem\> \<username\>
+/latcore whitelist \<addUUID | remUUID\> \<UUID\>
 
 /latcore blacklist <list | clear>
 /latcore blacklist <add | rem> <username>
