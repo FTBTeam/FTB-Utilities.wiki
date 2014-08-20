@@ -1,6 +1,8 @@
-Welcome to the LatCoreMC wiki!
+## Welcome to the LatCoreMC wiki!
 
 LatCoreMC is a core mod for LatvianModder's mods. It adds several commands and items.
+
+# Commands
 
 Type /latcore in chat to see all of them (no OP required)
 
@@ -10,6 +12,8 @@ Type /latcore in chat to see all of them (no OP required)
 
 LatCoreMC will check for new versions of my mods, but you can disable automatic checking in config.
 
+# The Security System
+
 /latcore whitelist <list | clear>
 /latcore whitelist <add | rem> <username>
 /latcore whitelist <addUUID | remUUID> <UUID>
@@ -18,4 +22,21 @@ LatCoreMC will check for new versions of my mods, but you can disable automatic 
 /latcore blacklist <add | rem> <username>
 /latcore blacklist <addUUID | remUUID> <UUID>
 
-Like CoFH has its friends system, and e.g. Tessaracts can be Public, Private or Restricted, then my blocks can be Public, Private, Whitelisted or Blacklisted. Let's say you are on a huge server. You don't mind people accessing your blocks, except for that one annoying guy, who likes to steal your stuff. You can blacklist him, and anyone except for him will be able to open / destroy your blocks. Blocks that are not public can be mined by those, who can access it, however it can't be blown up.
+Like CoFH has its friends system, and e.g. Tessaracts can be Public, Private or Restricted, then my blocks can be Public, Private, Whitelisted or Blacklisted. Let's say you are on a huge server. You don't mind people accessing your blocks, except for that one annoying guy, who likes to steal your stuff. You can blacklist him, and anyone except for him will be able to open / destroy your blocks. Blocks that are not public can be mined by those, who can access it, however it can't be blown up. This security system is used by most of my mods.
+
+# Tool tips
+
+LatCoreMC also adds "Registry name:" line & "Ore Dictionary names:" tool tips, if advanced tool tips are enabled
+(can be enabled by pressing F3 + H ingame)
+
+Registry name is just something like "stone" or "netherStar" or "Elemite:echest" (for vanilla items, the "minecraft:" is removed)
+
+OreNames is a list of all Ore Dictionary names available for the item, e.g. "ingotCopper" or "blockGlass" or "stone" (mostly used by modders)
+
+# Items & Blocks
+
+LatCoreMC only adds 2 items & 1 block. Those are Link Card, Block Painter & Paintable Block.
+
+Link Card can link 1 block to another, simply right click on the block you want to link (the card will start to glow) and then click on the target block (if succeed, then the Link Card will stop glowing)
+
+Block Painter is item used to paint IPaintable blocks, e.g. Paintable Block (just an example block, not really used by anything), Trade Block from CoinsMod & ESU from Elemite mod.
