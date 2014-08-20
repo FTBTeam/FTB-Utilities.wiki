@@ -14,13 +14,13 @@ LatCoreMC will check for new versions of my mods, but you can disable automatic 
 
 # The Security System
 
-/latcore whitelist \<list | clear\>
-/latcore whitelist \<add | rem\> \<username\>
-/latcore whitelist \<addUUID | remUUID\> \<UUID\>
+/latcore whitelist \<list | clear\><br>
+/latcore whitelist \<add | rem\> \<username\><br>
+/latcore whitelist \<addUUID | remUUID\> \<UUID\><br>
 
-/latcore blacklist \<list | clear\>
-/latcore blacklist \<add | rem> <username\>
-/latcore blacklist \<addUUID | remUUID> <UUID\>
+/latcore blacklist \<list | clear\><br>
+/latcore blacklist \<add | rem> <username\><br>
+/latcore blacklist \<addUUID | remUUID> <UUID\><br>
 
 Like CoFH has its friends system, and e.g. Tessaracts can be Public, Private or Restricted, then my blocks can be Public, Private, Whitelisted or Blacklisted. Let's say you are on a huge server. You don't mind people accessing your blocks, except for that one annoying guy, who likes to steal your stuff. You can blacklist him, and anyone except for him will be able to open / destroy your blocks. Blocks that are not public can be mined by those, who can access it, however it can't be blown up. This security system is used by most of my mods.
 
