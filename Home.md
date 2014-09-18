@@ -14,10 +14,10 @@ Don't worry, you can't do anything bad with UUID, they are just identifiers. The
 
 LatCoreMC will check for new versions of my mods, but you can disable automatic checking in config.
 
-/latcore setnick \<custom username\> - This sets you a custom display name (The one above your head & in chat)<br>
-/latcore setnick null - Custom nick will be cleared<br>
-/latcore realnick \<custom username\> - This will print the real nick (command sender name) for the player<br>
-/latcore setskin and /latcore setcape are still WIP<br>
+/setlmnick \<custom username\> - This sets you a custom display name (The one above your head & in chat)<br>
+/setlmnick null - Custom nick will be cleared<br>
+/reallmnick \<custom username\> - This will print the real nick (command sender name) for the player<br>
+/setlmskin and /setlmcape are still WIP<br>
 
 # The Security System
 
