@@ -14,6 +14,11 @@ Don't worry, you can't do anything bad with UUID, they are just identifiers. The
 
 LatCoreMC will check for new versions of my mods, but you can disable automatic checking in config.
 
+/latcore setnick \<custom username\> - This sets you a custom display name (The one above your head & in chat)<br>
+/latcore setnick null - Custom nick will be cleared<br>
+/latcore realnick \<custom username\> - This will print the real nick (command sender name) for the player<br>
+/latcore setskin and /latcore setcape are still WIP<br>
+
 # The Security System
 
 /latcore whitelist \<list | clear\><br>
@@ -31,14 +36,14 @@ Like CoFH has its friends system, and e.g. Tessaracts can be Public, Private or 
 LatCoreMC also adds "Registry name:" line & "Ore Dictionary names:" tool tips, if advanced tool tips are enabled
 (can be enabled by pressing F3 + H ingame)
 
-Registry name is just something like "stone" or "netherStar" or "Elemite:echest" (for vanilla items, the "minecraft:" is removed)
+Registry name is just something like "minecraft:stone" or "minecraft:netherStar" or "Elemite:echest", the string ID for /give command & cross-mod recipes
 
-OreNames is a list of all Ore Dictionary names available for the item, e.g. "ingotCopper" or "blockGlass" or "stone" (mostly used by modders)
+OreNames is a list of all Ore Dictionary names available for the item, e.g. "ingotCopper" or "blockGlass" or "stone"
 
 # Items & Blocks
 
-LatCoreMC only adds 2 items & 1 block. Those are Link Card, Block Painter & Paintable Block.
+LatCoreMC only adds few items. Those are Link Card, Block Painter, Paintable Block & Paintable Facade.
 
 Link Card can link 1 block to another, simply right click on the block you want to link (the card will start to glow) and then click on the target block (if succeed, then the Link Card will stop glowing)
 
-Block Painter is item used to paint IPaintable blocks, e.g. Paintable Block (just an example block, not really used by anything), Trade Block from CoinsMod & ESU from Elemite mod.
+Block Painter is item used to paint IPaintable blocks, e.g. Paintable Block (just an example block, not really used by anything), Trade Block from CoinsMod or Circuit Boards from Elemite mod.
