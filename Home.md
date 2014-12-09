@@ -1,6 +1,6 @@
 # Welcome to the LatCoreMC wiki!
 
-LatCoreMC is a core mod for LatvianModder's mods. It adds several commands and items.
+LatCoreMC is a core mod for all LatvianModder's mods. It adds several commands and cool things
 
 # Commands
 
