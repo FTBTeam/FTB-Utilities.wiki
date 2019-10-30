@@ -29,13 +29,13 @@ Argument types: `<required>`, `[optional]`
 - `/chunks info` - Tells information about the chunk player is standing in
 - `/chunks claim_as` - Claim chunk as a server created team. Can be used for spawn chunks
 - `/kickme` - Kicks the player. Useful with the bug where player gets stuck in bed with chat open
-- `/ranks create <id> [parents...]` - Creates a new rank
 - `/ranks info <rank|player>` - Tells information about rank
+- `/ranks create <id> [parents...]` - Creates a new rank
+- `/ranks delete` - Deletes a rank
 - `/ranks add <rank|player> <parent>` - Adds parent to rank
 - `/ranks remove <rank|player> [parent]` - Removes parent from rank
 - `/ranks get_permission <rank|player> <permission>` - `getp` also works. Tells value of a permission
 - `/ranks set_permission <rank|player> <value>` - `setp` also works. Sets permission for rank or player
-- `/ranks delete` - Deletes a rank
 - `/heal [player]` - Heals player
 - `/killall [type]` - Kills all non-player, non-basic entities. Type can be specified
 - `/nbtedit` - Edits NBT of block or entity player is currently looking at
