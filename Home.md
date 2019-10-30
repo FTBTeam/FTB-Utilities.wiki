@@ -1,5 +1,11 @@
 ### [FTB Utilities](https://www.curseforge.com/minecraft/mc-mods/ftb-utilities) is a mod all about helping server owners to manage their servers with permission system, chunk protection, backups, and a ton of other things!
 
+---
+
+## Find Chunk Claiming [wiki here](https://github.com/FTBTeam/FTB-Chunks/wiki)
+
+## Find Ranks [wiki here](https://github.com/FTBTeam/FTB-Ranks/wiki)
+
 ### Command List
 
 Argument types: `<required>`, `[optional]`
@@ -18,16 +24,6 @@ Argument types: `<required>`, `[optional]`
 - `/trash_can` - Opens a trash can. Anything you drop in will disappear
 - `/back` - Teleports to previous location
 - `/spawn` - Teleports to spawn
-- `/chunks claim` - Claims the chunk you are standing in
-- `/chunks unclaim` - Unclaims the chunk you are standing in
-- `/chunks load` - Enables chunkloading in the chunk you are standing in, if you have claimed it
-- `/chunks unload` - Disables chunkload in the chunk you are standing in
-- `/chunks unclaim_all [dimension] [player]` - Unclaims all chunks in dimension (can be number or 'all'). If player is not specified, player that runs command is used
-- `/chunks unload_all [dimension] [player]` - Unloads all chunks, similar to unclaim_all
-- `/chunks unclaim_everything [dimension]` - Unclaims everyone's chunks
-- `/chunks unload_everything [dimension]` - Unloads everyone's chunks
-- `/chunks info` - Tells information about the chunk player is standing in
-- `/chunks claim_as` - Claim chunk as a server created team. Can be used for spawn chunks
 - `/kickme` - Kicks the player. Useful with the bug where player gets stuck in bed with chat open
 - `/ranks info <rank|player>` - Tells information about rank
 - `/ranks create <id> [parents...]` - Creates a new rank
