@@ -60,6 +60,12 @@ Set `ftbutilities.chunkloader.max_chunks` permission to `30` or any other number
 
 ---
 
+### How to make chunks load only when player is online?
+
+Set `ftbutilities.chunkloader.load_offline` permission to `false`.
+
+---
+
 ### How to claim spawn chunks / different area?
 
 1. `/team create_server_team spawn` - Create spawn team
