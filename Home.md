@@ -16,6 +16,8 @@ First make sure Sponge or Spigot or other non-Forge mod/plugin loaders are insta
 
 Read the [Ranks page](https://github.com/FTBTeam/FTB-Ranks/wiki)
 
+You can find the permission list [here](https://gist.github.com/LatvianModder/580500873676c5252c72957fd93e4a28)
+
 ---
 
 ### Does this mod work with Sponge / Spigot / Paper / any other non-Forge plugin system?
