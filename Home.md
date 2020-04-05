@@ -1,1 +1,1 @@
-This wiki has been moved to [https://faq.ftb.world/books/ftb-utilities/page/frequently-asked-questions](https://faq.ftb.world/books/ftb-utilities/page/frequently-asked-questions)!
+This wiki has been moved to [https://faq.ftb.world/books/ftb-utilities](https://faq.ftb.world/books/ftb-utilities)!
