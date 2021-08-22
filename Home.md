@@ -1,1 +1,1 @@
-This wiki has been moved to [https://www.notion.so/feedthebeast/FTB-Mod-Documentation-da2e359bad2449459d58d787edda3168)!
+This wiki has been moved to [Notion](https://www.notion.so/feedthebeast/FTB-Mod-Documentation-da2e359bad2449459d58d787edda3168)!
