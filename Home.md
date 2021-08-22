@@ -1,1 +1,1 @@
-This wiki has been moved to [https://faq.ftb.world/books/ftb-utilities](https://faq.ftb.world/books/ftb-utilities)!
+This wiki has been moved to [https://www.notion.so/feedthebeast/FTB-Mod-Documentation-da2e359bad2449459d58d787edda3168)!
